@@ -23,7 +23,34 @@ The input that i have given to my wordcount program is:
 It have generated the following output:
 ![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/ICP2/Documentation/Output1.JPG?raw=true)
 
-## Task 2:
+## Task 2: The task is to count the frequency of the odd numbers and the even numbers in the given input file using Map Reduce algorithm.
+
+The procedure that i have followed is same as above.the input file that i have given to my map reduce is as follows:
+
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/ICP2/Documentation/Input2.JPG?raw=true)
+
+It have generated the following output:
+
+![](![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/ICP2/Documentation/Output2.JPG?raw=true))
+
+## Bonus Task: By considering the usecase1, to count the frequency of the characters in the given input file using the Map Reduce.
+
+I have given the following input file:
+
+![](![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/ICP2/Documentation/Input3.JPG?raw=true))
+
+It have generated the following output:
+
+![](![](![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/ICP2/Documentation/Output3.JPG?raw=true)))
+
+
+
+
+
+
+
+
+
 
 
 
