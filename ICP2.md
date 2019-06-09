@@ -37,11 +37,11 @@ It have generated the following output:
 
 I have given the following input file:
 
-![](![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/ICP2/Documentation/Input3.JPG?raw=true))
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/ICP2/Documentation/Input3.JPG?raw=true)
 
 It have generated the following output:
 
-![](![](![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/ICP2/Documentation/Output3.JPG?raw=true)))
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/ICP2/Documentation/Output3.JPG?raw=true)
 
 
 
