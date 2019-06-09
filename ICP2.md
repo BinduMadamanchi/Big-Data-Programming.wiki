@@ -43,6 +43,9 @@ It have generated the following output:
 
 ![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/ICP2/Documentation/Output3.JPG?raw=true)
 
+I have modified the pom.xml file in Intellij IDE in 
+
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/ICP2/Documentation/pom.JPG?raw=true)
 
 
 
