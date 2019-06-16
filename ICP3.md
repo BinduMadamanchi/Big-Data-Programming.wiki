@@ -42,6 +42,10 @@ n-matrix:
 
 ![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/ICP3/Documentation/reducer%20class.JPG?raw=true)
 
+* The final output that i got was as below:
+
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/ICP3/Documentation/Output1.JPG?raw=true)
+
 
 
 
