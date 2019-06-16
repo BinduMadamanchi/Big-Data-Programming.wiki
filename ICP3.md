@@ -1,6 +1,6 @@
 ## **Name : Naga Bindu Madamanchi**
 ## **Student ID : 16273070**
-## **Class ID : 16**
+## **Class ID : 15**
 ## Instructor : Zeenat Tariq 
 
 ## Aim : The task here is to calculate the Matrix Multiplication of two matrices which are located in two different test files.
