@@ -40,7 +40,7 @@ n-matrix:
 
 * In reducer phase or reducer class here, only one key is processed at a time. And finally for each key,it divides the values into the two lists 'm' and 'n'.
 
-https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/ICP3/Documentation/reducer%20class.JPG?raw=true
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/ICP3/Documentation/reducer%20class.JPG?raw=true)
 
 
 
