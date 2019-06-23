@@ -4,8 +4,8 @@
 ## Instructor : Zeenat Tariq 
 
 ## Aim : 1) Using Sqoop to import and export mySQL tables to HDFS
-         2) To Create Hive Tables using HQL Script and then using the Sqoop to import and export tables to the realational 
-            db.
+         2) To Create Hive Tables using HQL Script and then using the Sqoop to import and export tables 
+            to the realational db.
          3) To perform atleast 3 queries from the databases.
 
 ## Technologies and Tools Used : 
