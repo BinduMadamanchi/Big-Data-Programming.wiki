@@ -11,7 +11,7 @@
 
 I have considered the zomato dataset to perform this task.
 
-## Queries:
+### Queries:
 
 This is to display the zomato table from Hive:
 
@@ -25,6 +25,8 @@ FIELDS TERMINATED BY ‘,’ stored as textfile;
 2) hadoop fs –copyFromLocal /home/user/data/weather/2012.txt --.xlxs
 
 3)LOAD DATA INPATH ‘hdfs:/data/2012.txt’ INTO TABLE zomato;
+
+### Queries:
 
 * Query1 :
 
@@ -76,9 +78,81 @@ To know the average rating of the restaurants grouped by cuisines.
 select avg(AverageRating),count(RestaurantName) from zomato where cuisine="Italian- Pizza" //(group by cuisines)
 
 
-2)Solr: Need to create a solr collection and then add the required field types to schema.xml. And then perform 10 intuitive queries in dataset with atleast 5 of them the nested queries. Also need to record the time taken for execution of these queries.
+### 2)Solr: Need to create a solr collection and then add the required field types to schema.xml. And then perform 10 intuitive queries in dataset with atleast 5 of them the nested queries. Also need to record the time taken for execution of these queries.
 
-Query1:
+ ### Approach Followed:
+
+
+Here the dataset should be updated(as column each) and i have attached the updated dataset in the 'source' folder of the code section of Lab1.
+
+* Configuring the schema.xml file in solr:
+
+  So after creating the core and collection, schema.xml file need to be updated(added) with the new field types(i.e, the columns of the dataset).
+
+----------Screenshot of schema.xml
+
+* After modifying the xml file, in documents section under the collection, we need to import the dataset. here is now it looks:
+
+---------- documents section after loading the image and also the success page.
+
+* Query1:
+
+A query to display the restaurant with best customer satisfaction.
+
+OnlineDelivery="Yes"and TableBooking="Yes" and DeliverNow="Yes"
+
+* Query 2:
+
+A query to list all the cuisines in Hyderabad which have 'Excellent' rating
+
+City="Hyderabad" and Rating="Excellent"
+
+* Query 3:
+
+To list the restaurants and cuisines in 'Banjara Hills' which will deliver food.
+
+OnlineDelivery:"yes" and Locality:"Banjara Hills"
+
+* Query 4:
+
+To get the list of the restaurants that come under Indian Cuisine.
+
+Cuisines:"Indian"
+
+* Query 5 :
+
+To get the list of restaurants where we can reserve the tables in Hitech City,Hyderabad
+
+City:"Hyderabad" and Locality:"Hitech City"
+
+* Query 6 :
+
+To get the top 15 costliest restaurants in "Singapore"
+
+City:"Singapore"
+
+sort ---      AverageCost desc
+fl ---- RestauantName,RestaurantId,City,Address,Cuisines
+
+* Query 6:
+
+To get all the restaurants with good ratings but are inexpansive.
+
+AverageCost:[20 TO 1000] and Rating="Excellent"
+fl ---- RestauantName,RestaurantId,City,Address,Cuisines
+
+* Query 7:
+
+
+
+
+
+
+
+
+
+
+
 
 
 
