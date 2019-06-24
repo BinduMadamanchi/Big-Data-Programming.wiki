@@ -143,6 +143,19 @@ fl ---- RestauantName,RestaurantId,City,Address,Cuisines
 
 * Query 7:
 
+To list the top 10 most famous restaurants:
+
+raw query parameters: join=true&join.field=RestaurantName
+wt: json
+tick indent
+tick facet
+facet.field:RestaurantName
+then execute
+
+* Query 8 :
+
+
+
 
 
 
