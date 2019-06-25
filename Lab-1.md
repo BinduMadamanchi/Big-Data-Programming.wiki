@@ -2,10 +2,68 @@
 ## **Student ID : 16273070**
 ## **Class ID : 15**
 ## Instructor : Zeenat Tariq 
+## Lab Assignment 1
 
-## Aim :
+## Task 1: 
 
-Task 1:
+### Problem: To implement the Mapreduce algorithm on finding facebook friends.
+
+* Given that facebook has a list of friends and given that friends can be bidirectional.They want to precompute the calculations in order to reduce the processing time by using the disk space they have.
+So here iam asked to calculate the everyone's common friends once a day using map reduce by using the disk space.
+
+When the following input is given to the map reduce algorithm :
+
+A -> B C D
+B -> A C D E
+C -> A B D E
+D -> A B C E
+E-> B C D
+
+Then, it should generate the following output:
+
+(A B) -> (C D)
+(A C) -> (B D)
+(A D) -> (B C)
+(B C) -> (A D E)
+(B D) -> (A C E)
+(B E) -> (C D)
+(C D) -> (A B E)
+(C E) -> (B D)
+(D E) -> (B C
+
+### Approach Followed:
+
+The approach that i have followed is :
+In map phase,the input data is splitted into blocks(i.e.,more number of inputs ) and will be formed in the format of key value pairs.
+And in grouping phase, grouping of values with respective keys is done and this will be sent as input to reducer. 
+
+And in reducer phase, it will group the data and intersection is performed.
+
+### Configuration:
+
+The pom.xml is modified in Intellij as follows:
+
+https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/ICP3/Documentation/pom-xml.JPG?raw=true
+
+The pom.xml have all the configurations like the libraries and the jars required to run the program. Maven automatically helps us in downloading all the required files through the configuration defined in pom.xml.
+
+* Input:
+
+
+
+* Output:
+
+
+### Evaluation:
+
+The mapreduce algorithm helps us in 
+
+
+
+
+
+
+
 
  Splitting  
 
