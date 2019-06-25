@@ -43,20 +43,47 @@ And in reducer phase, it will group the data and intersection is performed.
 
 The pom.xml is modified in Intellij as follows:
 
-https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/ICP3/Documentation/pom-xml.JPG?raw=true
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/ICP3/Documentation/pom-xml.JPG?raw=true)
 
 The pom.xml have all the configurations like the libraries and the jars required to run the program. Maven automatically helps us in downloading all the required files through the configuration defined in pom.xml.
 
 * Input:
 
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/Lab1/Documentation/Task%201/Task1-2.PNG?raw=true)
 
+* Code Snippet with execution part:
+
+We can see both the mapper and reducer classes along with main method:
+
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/Lab1/Documentation/Task%201/Task1-1.PNG?raw=true)
 
 * Output:
+
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/Lab1/Documentation/Task%201/Task1-3.PNG?raw=true)
 
 
 ### Evaluation:
 
-The mapreduce algorithm helps us in 
+The mapreduce algorithm in this case of finding a friends on facebook helps as mapper and reducer functions will be performed at same time on a many number of input blocks and the process is quick.
+
+## Task 2:
+
+### Problem: To calculate the occurances of each term in all of the documents given
+
+### Approach:
+
+When we pass the input to the mapper class,it will categorize the input in the form of key value pairs(i.e., categorizes the data into blocks based on the values of the same key) and then passes the same to reducer class or reducer phase. 
+
+In reducer phase, the sum will be performed and it keeps count of the iterations. It will gives the number of times present in the document and then the sum will be added.
+
+###Configurations:
+
+I have used IntelliJ to perform this task.
+Also i have modified the pom.xml as follows:
+
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/ICP3/Documentation/pom-xml.JPG?raw=true)
+
+* Input:
 
 
 
@@ -65,7 +92,11 @@ The mapreduce algorithm helps us in
 
 
 
- Splitting  
+
+
+
+
+ 
 
 
 ## Task-III : By considering one of the dataset from the given datasets,
