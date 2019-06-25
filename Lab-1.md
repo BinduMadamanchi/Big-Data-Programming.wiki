@@ -49,7 +49,7 @@ The pom.xml have all the configurations like the libraries and the jars required
 
 * Input:
 
-![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/Lab1/Documentation/Task%201/Task1-2.PNG?raw=true)
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/Lab1/Documentation/Task%201/task1-2.PNG?raw=true)
 
 * Code Snippet with execution part:
 
@@ -59,7 +59,7 @@ We can see both the mapper and reducer classes along with main method:
 
 * Output:
 
-![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/Lab1/Documentation/Task%201/Task1-3.PNG?raw=true)
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/Lab1/Documentation/Task%201/task1-3.PNG?raw=true)
 
 
 ### Evaluation & Conclusion:
