@@ -62,7 +62,7 @@ We can see both the mapper and reducer classes along with main method:
 ![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/Lab1/Documentation/Task%201/Task1-3.PNG?raw=true)
 
 
-### Evaluation:
+### Evaluation & Conclusion:
 
 The mapreduce algorithm in this case of finding a friends on facebook helps as mapper and reducer functions will be performed at same time on a many number of input blocks and the process is quick.
 
@@ -85,150 +85,169 @@ Also i have modified the pom.xml as follows:
 
 * Input:
 
+* Input 1(or Document1) :
+
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/Lab1/Documentation/Task2/Task2-2.PNG?raw=true)
+
+* Input 2(or Document2) :
+
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/Lab1/Documentation/Task2/task2-3.PNG?raw=true)
 
 
+* Output:
 
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/Lab1/Documentation/Task2/task2-4.PNG?raw=true)
 
+* Code Snippet:
 
+We can see the main class consisting of both the mapper and reducer classes:
 
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/Lab1/Documentation/Task2/task2-1.PNG?raw=true)
 
+### Evaluation & Conclusion:
 
-
-
-
- 
+Using the map reduce, we are improving the efficiency that is simaltaneously both the mapper and reducer can be applied on many number of input blocks.
 
 
 ## Task-III : By considering one of the dataset from the given datasets,
- 1) Need to create a Hive table with Complex data types, using the built-in functions in queries and perform 10 intuitive queries in dataset.
 
-I have considered the zomato dataset to perform this task.
+### a) Need to create a Hive table with Complex data types, using the built-in functions in queries and perform 10 intuitive queries in dataset.
+
+I have considered the superheros dataset to perform this task.
+
+Initially i have downloaded the superheros csv file from kaggle .Then imported this data this Hive as shown below:
+
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/Lab1/Documentation/Task3/Hive_table.JPG?raw=true)
+
+And then performed the following 10 queries on the data:
 
 ### Queries:
 
 * Query1 :
 
-To list the details of persons who have eye color as Blue.
-
+To get the heros whose eye color is Blue.
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/Lab1/Documentation/Task3/Hive1.JPG?raw=true)
 
 * Query 2 :
 
-To list the details of the top 10 heros published by 'Marvel Comics'
-
-
+To get the top 10 heros published by 'Marvel Comics'
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/Lab1/Documentation/Task3/Hive2.JPG?raw=true)
 
 * Query 3 :
 
-To display the maximum height based on the gender.
-
-
+To display the maximum height of the heros group by gender.
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/Lab1/Documentation/Task3/Hive3.JPG?raw=true)
 
 * Query 4:
 
 To count the number of heros who are not fair but short.
-
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/Lab1/Documentation/Task3/Hive2.JPG?raw=true)
 
 * Query 5:
 
-To display top 5 names of the heros by concatination of height and weight based on skin color 
+To display top 5 names  heros by concatination of height and weight based on skin color 
+
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/Lab1/Documentation/Task3/Hive5.JPG?raw=true)
 
 * Query 6:
 
 To display the average height and weight of the heros whose gender is not female and Alignment is good
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/Lab1/Documentation/Task3/Hive6.JPG?raw=true)
 
 * Query 7 :
 
 To list the top 10 heros who have good physique.
-
-Select * from dataset1 sort by Height,Weight limit 10;
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/Lab1/Documentation/Task3/Hive7.JPG?raw=true)
 
 * Query 8:
 
 To display all the publishers whose name start with 'a'
-
-
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/Lab1/Documentation/Task3/Hive8.JPG?raw=true)
 
 * Query 9:
 
 To list all the heros who have both the eye color and skin color as "blue"
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/Lab1/Documentation/Task3/Hive9.JPG?raw=true)
 
 * Query 10:
 
 To display the heros who are less in weight but not females and name starts with 'A'.
-
-
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/Lab1/Documentation/Task3/Hive10.JPG?raw=true)
 
 
 ### 2)Solr: Need to create a solr collection and then add the required field types to schema.xml. And then perform 10 intuitive queries in dataset with atleast 5 of them the nested queries. Also need to record the time taken for execution of these queries.
 
  ### Approach Followed:
 
+I have downloaded the zomato.csv file to perform these queries.
 
-Here the dataset should be updated(as column each) and i have attached the updated dataset in the 'source' folder of the code section of Lab1.
+Then in Solr, i have created a collection named "zomato2" by following the queries given in the ppt.
 
 * Configuring the schema.xml file in solr:
 
   So after creating the core and collection, schema.xml file need to be updated(added) with the new field types(i.e, the columns of the dataset).
 
-----------Screenshot of schema.xml
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/Lab1/Documentation/Task3/Schema.JPG?raw=true)
 
 * After modifying the xml file, in documents section under the collection, we need to import the dataset. here is now it looks:
 
----------- documents section after loading the image and also the success page.
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/Lab1/Documentation/Task3/Solr%20Success.JPG?raw=true)
 
 * Query1:
 
-A query to display the restaurant with best customer satisfaction.
-
-OnlineDelivery="Yes"and TableBooking="Yes" and DeliverNow="Yes"
+A query to display the restaurants with best customer satisfaction.
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/Lab1/Documentation/Task3/solr1.JPG?raw=true)
 
 * Query 2:
 
 A query to list all the cuisines in Hyderabad which have 'Excellent' rating
-
-City="Hyderabad" and Rating="Excellent"
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/Lab1/Documentation/Task3/solr2.JPG?raw=true)
 
 * Query 3:
 
 To list the restaurants and cuisines in 'Banjara Hills' which will deliver food.
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/Lab1/Documentation/Task3/solr3-1.JPG?raw=true)
 
-OnlineDelivery:"yes" and Locality:"Banjara Hills"
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/Lab1/Documentation/Task3/solr3-2.JPG)
 
-* Query 4:
+* Query 5:
 
 To get the list of the restaurants that come under Indian Cuisine.
-
-Cuisines:"Indian"
-
-* Query 5 :
-
-To get the list of restaurants where we can reserve the tables in Hitech City,Hyderabad
-
-City:"Hyderabad" and Locality:"Hitech City"
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/Lab1/Documentation/Task3/solr4.JPG?raw=true)
 
 * Query 6 :
 
+To get the list of restaurants where we can reserve the tables in Hitech City,Hyderabad
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/Lab1/Documentation/Task3/solr5.JPG?raw=true)
+
+* Query 7 :
+
 To get the top 15 costliest restaurants in "Singapore"
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/Lab1/Documentation/Task3/solr6.JPG?raw=true)
 
-City:"Singapore"
-
-sort ---      AverageCost desc
-fl ---- RestauantName,RestaurantId,City,Address,Cuisines
-
-* Query 6:
+* Query 8:
 
 To get all the restaurants with good ratings but are inexpansive.
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/Lab1/Documentation/Task3/solr7.JPG?raw=true)
 
-
-
-* Query 7:
+* Query 9:
 
 To list the top 10 most famous restaurants:
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/Lab1/Documentation/Task3/solr8-1.JPG?raw=true)
 
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/Lab1/Documentation/Task3/solr8-2.JPG?raw=true)
 
-* Query  8:
+* Query  10:
 
  Get the restaurant with best rating color sorted in descending order of Votes
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/Lab1/Documentation/Task3/solr11.JPG?raw=true)
+
+
+### Video Link:[Video Link](https://drive.google.com/drive/folders/1CtyWTHfM4HYSkgAvZxixlNo3TbEzaIvD?usp=sharing)
+
+
+
+
 
 
 
