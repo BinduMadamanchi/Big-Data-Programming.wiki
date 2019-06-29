@@ -66,7 +66,9 @@ Query1: This query displays all the recipes within the table.
 Query2: List all the columns with recipe lasagna
 ![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/ICP7/Documentation/13.PNG?raw=true)
 
+Video Link :
 
+[ICP 7 Video Link](https://drive.google.com/open?id=1CtyWTHfM4HYSkgAvZxixlNo3TbEzaIvD)
 
 
  
