@@ -68,7 +68,7 @@ The Breadth First Search algorithm generates the following output in the form of
 
 ## Video Link :
 
-[Video Link for this ICP](https://drive.google.com/drive/folders/1CtyWTHfM4HYSkgAvZxixlNo3TbEzaIvD?usp=sharing)
+[Video Link for this ICP](https://drive.google.com/open?id=1DvMODVXyKl8ruIWETZVbqFZ_gmmf_rlT)
 
 
 
