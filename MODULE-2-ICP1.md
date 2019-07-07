@@ -93,7 +93,7 @@ The character count displayed is as follows :
 
 ## Video Link :
 
-[Video Link](https://drive.google.com/drive/folders/1CtyWTHfM4HYSkgAvZxixlNo3TbEzaIvD?usp=sharing)
+[Video Link](https://drive.google.com/open?id=1DvMODVXyKl8ruIWETZVbqFZ_gmmf_rlT)
 
 
 
