@@ -26,6 +26,8 @@ I have updated the configurations(added the library dependencies) in build.sbt a
 
 Firstly i have created the new scala class which have the following code :
 
+I have given the input as text file which have some group of words for the word count program. we could see type of the count specified in the regex as 'word count', and so it performs the total count of each word and will output the same into the mentioned output file. And the two transformations used here are the flatmap amd map. The two actions used are the foreach and take().
+
 ![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/Spark/ICP1/Documents/2.JPG?raw=true)
 
 ![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/Spark/ICP1/Documents/3.JPG?raw=true)
@@ -38,8 +40,7 @@ For this code, i have the below input as input.txt as follows :
 
 ## Output :
 
-I haven the above input which have some group of words to the word count program. we could see type of the count specified 
- in the regex as 'word count', and so it performs the total count of each word and will output the same into the mentioned output file. And the two transformations used here are the flatmap amd map. The two actions used are the foreach and take(). The output looks like as follows :
+ The output looks like as follows :
 
 ![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/Spark/ICP1/Documents/5.JPG?raw=true)
 
