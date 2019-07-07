@@ -50,7 +50,7 @@ The merge sort algorithm retuens the folloing output with the elements sorted in
 ### Question 2 : To perform Breadth First Search in Graph in spark.
 
 In Breadth First search, firstly it traverses through one level of the children nodesand then traverses through the level of grand children nodes and so on.
-And in this approach, the visited node is marked as 'Visited'.so it avoides these visited nodes while it is traversing for next time. I had set the Initial configurations and the spark contexts as shown below in the code.Here a graph is given in the form of lists.
+And in this approach, the visited node is marked as 'Visited'.so it avoides these visited nodes while it is traversing for next time. I had set the Initial configurations and the spark contexts as shown below in the code.Here a graph is given in the form of lists.Here the input graph is given in the form of list as shown below. The list is immutable sequence of elements in the form of linked list.The total will be passed as flat map in BFS0 function.'FilerNot' method filters all the visited nodes out. The code snippets for this is as follows:
 
 ![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/Spark/ICP2/Documentation/6.JPG?raw=true)
 
@@ -62,7 +62,7 @@ The data from the graph has been given as input in the format below :
 
 ## Output :
 
-The Breadth First Search algorithm generates the following output as follows :
+The Breadth First Search algorithm generates the following output in the form of lists as follows :
 
 ![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/Spark/ICP2/Documentation/8.JPG?raw=true)
 
