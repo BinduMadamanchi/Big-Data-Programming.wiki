@@ -4,14 +4,14 @@
 ## Instructor : Zeenat Tariq 
 
 ## Aim : 
-         ### Question 1:
+         Question 1:
          1) To create a data framesdirectly on import by importing the data frame.
          2) Then saving that data to the file.
          3) To check for the Duplicate records in the dataset.
          4) To apply the Union operation on the dataset and then ordering the output by CountryName alphabetically. 
          5) To use the Groupby Query based on treatment.
 
-         ### Question 2:
+         Question 2:
 
          1) To apply the queries related to joins and Aggregate functions.
          2) A query to fetch 13 row from the dataset.        
@@ -21,7 +21,7 @@
 
 ## Configurations :
 
-    I have modified the build.sbt as shown below :
+       * I have modified the build.sbt as shown below :
 
 15
      
@@ -123,6 +123,8 @@ The 13th row that is displayed as output is shown in below screenshot :
 17
 
 ## Video Link :
+
+
 
 
 
