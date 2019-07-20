@@ -7,14 +7,14 @@
          1) To import the dataset as a csv file and then to create a data frames directly 
          2) To Concatenate the chunks into the list and then convert to a DataFrame.
          3) To remove the duplicates
-         4) Name Columns
-         5) Output DataFrame
-         6) Create vertices
-         7) Show some vertices
-         8) Show some edges
+         4) To Name the Columns
+         5) To Output the DataFrame
+         6) Creating the vertices
+         7) Showing the vertices
+         8) Showing the edges
          9) Vertex in-Degree
          10) Vertex out-Degree
-         11) Apply the motif findings.
+         11) Applying motif findings.
 
 ## Technologies and Tools Used : 
        * IntelliJ IDEA
@@ -73,7 +73,42 @@ In order to create the vertices from station.csv, i have removed all the duplica
 
 ![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/SPARK%20MODULE-2/ICP5/Documentation/q6.JPG?raw=true) 
 
-### Question 7: Showing some vertices
+### Question 7: Showing the vertices
+   
+      The vertices can be displayed using the show() function as shown below.
+
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/SPARK%20MODULE-2/ICP5/Documentation/q7.JPG?raw=true)
+
+### Question 8: Showing the edges
+
+ The edges for the trips.csv file can be shown using the show() function as follows :
+
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/SPARK%20MODULE-2/ICP5/Documentation/q8.JPG?raw=true)
+
+### Question 9: Vertex in-Degree
+ 
+   The In degree refers to count of arcs it will be incidenting to and the Vertex in-Degree refers to the total number of arcs directed towards the vertex.  
+The code for the in-degree is as follows:
+
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/SPARK%20MODULE-2/ICP5/Documentation/q9.JPG?raw=true)
+
+### Question 10: Vetex out-degree
+
+   The out-degree refers to the number of arcs it will be incidenting from and the Vertex out-Degree refers to the total number of arcs directed away from the vertex.
+The code for the vertex out-degree is as follows :
+
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/SPARK%20MODULE-2/ICP5/Documentation/q10_0.JPG?raw=true)
+
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/SPARK%20MODULE-2/ICP5/Documentation/q10.JPG?raw=true)
+
+### Question 11: Applying motif findings
+
+    
+
+
+
+  
+ 
 
 
 
