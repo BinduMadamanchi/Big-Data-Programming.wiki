@@ -30,7 +30,7 @@
 
 ## Configurations :
 
-  I have modified build.sbt by adding the required dependencies as follows : 
+I have modified build.sbt by adding the required dependencies as follows : 
 
 ![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/SPARK%20MODULE-2/ICP5/Documentation/1.JPG?raw=true)
 
@@ -38,7 +38,7 @@
 
 ### Question 1: Import the dataset as a csv file and create data frames directly on import than create graph out of the data frame created.
 
-   For this i have downloaded the given dataset stations.csv and trips.csv and saved it on my local. Then i have loaded it and then created the data frame. The code for loading it and creating a data frame is shown below :
+For this i have downloaded the given dataset stations.csv and trips.csv and saved it on my local. Then i have loaded it and then created the data frame. The code for loading it and creating a data frame is shown below :
 
 ![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/SPARK%20MODULE-2/ICP5/Documentation/q1_1.JPG?raw=true)
 
@@ -57,7 +57,7 @@ The code that i have written for this is as follows :
 
 ### Question 3: To remove the duplicates
 
-   I have used the distinct() function in the query to remove the duplicates. This will gives us only the unique values while creating the vertices.
+I have used the distinct() function in the query to remove the duplicates. This will gives us only the unique values while creating the vertices.
 
  ![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/SPARK%20MODULE-2/ICP5/Documentation/q3.JPG?raw=true)
 
@@ -79,33 +79,33 @@ I have displayed the stations and trips dataframes using the show() function as 
 
 ### Question 6: To Create vertices
 
-  I have created the vertices by taking the station.csv file and edges from the trips.csv file.
+I have created the vertices by taking the station.csv file and edges from the trips.csv file.
 In order to create the vertices from station.csv, i have removed all the duplicates first by using the distinct() function.
 
 ![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/SPARK%20MODULE-2/ICP5/Documentation/q6.JPG?raw=true) 
 
 ### Question 7: Showing the vertices
    
-      The vertices can be displayed using the show() function as shown below.
+The vertices can be displayed using the show() function as shown below.
 
 ![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/SPARK%20MODULE-2/ICP5/Documentation/q7.JPG?raw=true)
 
 ### Question 8: Showing the edges
 
- The edges for the trips.csv file can be shown using the show() function as follows :
+The edges for the trips.csv file can be shown using the show() function as follows :
 
 ![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/SPARK%20MODULE-2/ICP5/Documentation/q8.JPG?raw=true)
 
 ### Question 9: Vertex in-Degree
  
-   The In degree refers to count of arcs it will be incidenting to and the Vertex in-Degree refers to the total number of arcs directed towards the vertex.  
+The In degree refers to count of arcs it will be incidenting to and the Vertex in-Degree refers to the total number of arcs directed towards the vertex.  
 The code for the in-degree is as follows:
 
 ![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/SPARK%20MODULE-2/ICP5/Documentation/q9.JPG?raw=true)
 
 ### Question 10: Vetex out-degree
 
-   The out-degree refers to the number of arcs it will be incidenting from and the Vertex out-Degree refers to the total number of arcs directed away from the vertex.
+The out-degree refers to the number of arcs it will be incidenting from and the Vertex out-Degree refers to the total number of arcs directed away from the vertex.
 The code for the vertex out-degree is as follows :
 
 ![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/SPARK%20MODULE-2/ICP5/Documentation/q10_0.JPG?raw=true)
@@ -114,7 +114,7 @@ The code for the vertex out-degree is as follows :
 
 ### Question 11: Applying motif findings
  
-    Actually the motif findings is a search for structural  pattern  in a graph. Motifs can be displayed using the function motifs.show(). The code is as follows:
+Actually the motif findings is a search for structural  pattern  in a graph. Motifs can be displayed using the function motifs.show(). The code is as follows:
 
 ![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/SPARK%20MODULE-2/ICP5/Documentation/q11_0.JPG?raw=true)
 
@@ -124,29 +124,29 @@ The code for the vertex out-degree is as follows :
 
 ### Question 1: Vertex degree
        
-  The below code gives us the combination of in-degree and out-degree(degree) of the each and every vertex.
+The below code gives us the combination of in-degree and out-degree(degree) of the each and every vertex.
 
 ![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/SPARK%20MODULE-2/ICP5/Documentation/bonus%20q1.JPG?raw=true)
 
-![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/SPARK%20MODULE-/ICP5/Documentation/bonus%20q_1.JPG?raw=true)
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/SPARK%20MODULE-2/ICP5/Documentation/bonus%20q_1.JPG?raw=true)
 
 ### Question 2: what are the most common destinations in the dataset from location to location.
  
-   Below is the query that i have used to display the top3 common destinations.
+Below is the query that i have used to display the top3 common destinations.
 
 ![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/SPARK%20MODULE-2/ICP5/Documentation/bonus%20q2.JPG?raw=true)
 
-![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/SPARK%20MODULE-/ICP5/Documentation/bonus%20q_2.JPG?raw=true)
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/SPARK%20MODULE-2/ICP5/Documentation/bonus%20q_2.JPG?raw=true)
 
 ### Question 3: what is the station with the highest ratio of in degrees but fewest out degrees.
 
-    Firstly i have performed the join operation on the in-degree and the out-degree and then the order by is performed twice to get the desired result.
+Firstly i have performed the join operation on the in-degree and the out-degree and then the order by is performed twice to get the desired result.
 
 The queries for this is shown below:
 
 ![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/SPARK%20MODULE-2/ICP5/Documentation/bonus%20q3.JPG?raw=true)
 
-![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/SPARK%20MODULE-/ICP5/Documentation/bonus%20q_3.JPG?raw=true)
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/SPARK%20MODULE-2/ICP5/Documentation/bonus%20q_3.JPG?raw=true)
 
 ### Question 4: To Save the graphs generated to a file.
 
@@ -154,9 +154,9 @@ Below are the queries that i used to save the generated graphs to local machine.
 
 ![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/SPARK%20MODULE-2/ICP5/Documentation/bonus%20q4.JPG?raw=true)
 
-![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/SPARK%20MODULE-/ICP5/Documentation/bonus%20q_4_1.JPG?raw=true)
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/SPARK%20MODULE-2/ICP5/Documentation/bonus%20q_4_1.JPG?raw=true)
 
-![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/SPARK%20MODULE-/ICP5/Documentation/bonus%20q_4_2.JPG?raw=true)
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/SPARK%20MODULE-2/ICP5/Documentation/bonus%20q_4_2.JPG?raw=true)
 
 ### Video Link:
 
