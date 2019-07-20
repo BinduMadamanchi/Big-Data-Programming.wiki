@@ -52,7 +52,33 @@ The code that i have written for this is as follows :
 
 ### Question 4: To Name the Columns
 
-For this 
+For this, i have changed the name of the columns in stations table from "Start Station" to "src" and "End Station" to "dst" as shown below in the queries.
+
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/SPARK%20MODULE-2/ICP5/Documentation/q4.JPG?raw=true) 
+
+### Question 5: To Output DataFrame
+
+I have displayed the stations and trips dataframes using the show() function as shown below:
+
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/SPARK%20MODULE-2/ICP5/Documentation/q5_0.JPG?raw=true) 
+
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/SPARK%20MODULE-2/ICP5/Documentation/q5_1.JPG?raw=true) 
+
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/SPARK%20MODULE-2/ICP5/Documentation/q5_2.JPG?raw=true) 
+
+### Question 6: To Create vertices
+
+  I have created the vertices by taking the station.csv file and edges from the trips.csv file.
+In order to create the vertices from station.csv, i have removed all the duplicates first by using the distinct() function.
+
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/SPARK%20MODULE-2/ICP5/Documentation/q6.JPG?raw=true) 
+
+### Question 7: Showing some vertices
+
+
+
+
+
 
 
 
