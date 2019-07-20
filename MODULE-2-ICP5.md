@@ -38,7 +38,7 @@ I have modified build.sbt by adding the required dependencies as follows :
 
 ### Question 1: Import the dataset as a csv file and create data frames directly on import than create graph out of the data frame created.
 
-For this i have downloaded the given dataset stations.csv and trips.csv and saved it on my local. Then i have loaded it and then created the data frame. The code for loading it and creating a data frame is shown below :
+For this i have downloaded the given dataset stations.csv and trips.csv and saved them on my local. Then i have loaded it and then created the data frame. The code for loading it and creating a data frame is shown below :
 
 ![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/SPARK%20MODULE-2/ICP5/Documentation/q1_1.JPG?raw=true)
 
