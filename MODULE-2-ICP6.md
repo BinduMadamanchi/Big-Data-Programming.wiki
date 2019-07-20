@@ -76,6 +76,8 @@ The code for the page rank algorithm is as follows :
 
 ![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/SPARK%20MODULE-2/ICP6/Documentation/8.JPG?raw=true)
 
+we can also find the weights as shown below(last column):
+
 ![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/SPARK%20MODULE-2/ICP6/Documentation/pagerankWeight.JPG?raw=true)
 
 ### Question 5: To Save the graphs generated to a file
@@ -104,6 +106,10 @@ The code for BFS is as follows:
 ### Output :
 
 ![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/SPARK%20MODULE-2/ICP6/Documentation/12.JPG?raw=true)
+
+## Video Link :
+
+[https://drive.google.com/open?id=1DvMODVXyKl8ruIWETZVbqFZ_gmmf_rlT](https://drive.google.com/open?id=1DvMODVXyKl8ruIWETZVbqFZ_gmmf_rlT)
 
 
 
