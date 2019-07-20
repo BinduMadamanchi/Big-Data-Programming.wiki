@@ -4,6 +4,8 @@
 ## Instructor : Zeenat Tariq 
 
 ## Aim :
+         Question 1:
+
          1) To import the dataset as a csv file and then to create a data frames directly 
          2) To Concatenate the chunks into the list and then convert to a DataFrame.
          3) To remove the duplicates
@@ -15,6 +17,13 @@
          9) Vertex in-Degree
          10) Vertex out-Degree
          11) Applying motif findings.
+
+         BONUS:
+
+         1) Vertex degree
+         2) what are the most common destinations in the dataset from location to location.
+         3) what is the station with the highest ratio of in degrees but fewest out degrees. 
+         4) Save graphs generated to a file.
 
 ## Technologies and Tools Used : 
        * IntelliJ IDEA
@@ -102,6 +111,38 @@ The code for the vertex out-degree is as follows :
 ![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/SPARK%20MODULE-2/ICP5/Documentation/q10.JPG?raw=true)
 
 ### Question 11: Applying motif findings
+ 
+    Actually the motif findings is a search for structural  pattern  in a graph. Motifs can be displayed using the function motifs.show(). The code is as follows:
+
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/SPARK%20MODULE-2/ICP5/Documentation/q11_0.JPG?raw=true)
+
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/SPARK%20MODULE-2/ICP5/Documentation/q11.JPG?raw=true)
+
+## BONUS 
+
+### Question 1: Vertex degree
+         2) what are the most common destinations in the dataset from location to location.
+         3) what is the station with the highest ratio of in degrees but fewest out degrees. 
+         4) Save graphs generated to a file.
+
+  The below code gives us the combination of in-degree and out-degree(degree) of the each and every vertex.
+
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/SPARK%20MODULE-2/ICP5/Documentation/bonus%20q1.JPG?raw=true)
+
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/SPARK%20MODULE-/ICP5/Documentation/bonus%20q_1.JPG?raw=true)
+
+### Question 2: what are the most common destinations in the dataset from location to location.
+
+    
+
+
+
+
+
+
+
+
+
 
     
 
