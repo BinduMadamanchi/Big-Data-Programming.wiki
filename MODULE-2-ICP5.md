@@ -4,7 +4,7 @@
 ## Instructor : Zeenat Tariq 
 
 ## Aim :
-         Question 1:
+         Task-1:
 
          1) To import the dataset as a csv file and then to create a data frames directly 
          2) To Concatenate the chunks into the list and then convert to a DataFrame.
@@ -33,6 +33,8 @@
   I have modified build.sbt by adding the required dependencies as follows : 
 
 ![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/SPARK%20MODULE-2/ICP5/Documentation/1.JPG?raw=true)
+
+## Task-1:
 
 ### Question 1: Import the dataset as a csv file and create data frames directly on import than create graph out of the data frame created.
 
@@ -121,10 +123,7 @@ The code for the vertex out-degree is as follows :
 ## BONUS 
 
 ### Question 1: Vertex degree
-         2) what are the most common destinations in the dataset from location to location.
-         3) what is the station with the highest ratio of in degrees but fewest out degrees. 
-         4) Save graphs generated to a file.
-
+       
   The below code gives us the combination of in-degree and out-degree(degree) of the each and every vertex.
 
 ![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/SPARK%20MODULE-2/ICP5/Documentation/bonus%20q1.JPG?raw=true)
@@ -132,6 +131,47 @@ The code for the vertex out-degree is as follows :
 ![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/SPARK%20MODULE-/ICP5/Documentation/bonus%20q_1.JPG?raw=true)
 
 ### Question 2: what are the most common destinations in the dataset from location to location.
+ 
+   Below is the query that i have used to display the top3 common destinations.
+
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/SPARK%20MODULE-2/ICP5/Documentation/bonus%20q2.JPG?raw=true)
+
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/SPARK%20MODULE-/ICP5/Documentation/bonus%20q_2.JPG?raw=true)
+
+### Question 3: what is the station with the highest ratio of in degrees but fewest out degrees.
+
+    Firstly i have performed the join operation on the in-degree and the out-degree and then the order by is performed twice to get the desired result.
+
+The queries for this is shown below:
+
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/SPARK%20MODULE-2/ICP5/Documentation/bonus%20q3.JPG?raw=true)
+
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/SPARK%20MODULE-/ICP5/Documentation/bonus%20q_3.JPG?raw=true)
+
+### Question 4: To Save the graphs generated to a file.
+
+Below are the queries that i used to save the generated graphs to local machine.
+
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/SPARK%20MODULE-2/ICP5/Documentation/bonus%20q4.JPG?raw=true)
+
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/SPARK%20MODULE-/ICP5/Documentation/bonus%20q_4_1.JPG?raw=true)
+
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/SPARK%20MODULE-/ICP5/Documentation/bonus%20q_4_2.JPG?raw=true)
+
+### Video Link:
+
+[ICP5 Video Link](https://drive.google.com/open?id=1DvMODVXyKl8ruIWETZVbqFZ_gmmf_rlT)
+
+
+
+
+
+ 
+
+
+
+
+
 
     
 
