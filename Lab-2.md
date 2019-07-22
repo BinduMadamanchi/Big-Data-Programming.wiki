@@ -24,35 +24,23 @@ So here iam asked to calculate the everyone's common friends once a day using ma
 
 When the following input is given to the map reduce algorithm :
 
-1 -> 2 3 4
-
-2 -> 1 3 4 5
-
-3 -> 1 2 4 5
-
-4 -> 1 2 3 5
-
-5-> 2 3 4
+ * 1 -> 2 3 4
+ * 2 -> 1 3 4 5
+ * 3 -> 1 2 4 5
+ * 4 -> 1 2 3 5
+ * 5-> 2 3 4
 
 Then, it should generate the following output:
 
-(1 2) -> (3 4)
-
-(1 3) -> (2 4)
-
-(1 4) -> (2 3)
-
-(2 3) -> (1 4 5)
-
-(2 4) -> (1 3 5)
-
-(2 5) -> (3 4)
-
-(3 4) -> (1 2 5)
-
-(3 5) -> (2 4)
-
-(4 5) -> (2 3)
+ * (1 2) -> (3 4)
+ * (1 3) -> (2 4)
+ * (1 4) -> (2 3)
+ * (2 3) -> (1 4 5)
+ * (2 4) -> (1 3 5)
+ * (2 5) -> (3 4)
+ * (3 4) -> (1 2 5)
+ * (3 5) -> (2 4)
+ * (4 5) -> (2 3)
 
 For finding out the mutual friends,this can be known by the following 2 phases, the mapper and the reducer phases. 
 In mapper phase, intially we are splitting each line based on " ".The main task of the mapper phase to generate the key value pairs for each line for the input provided.Here the slice method is used,based on which mapping happens.Now the generated key value pairs will be passed to the reducer phase.
