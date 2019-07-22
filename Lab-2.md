@@ -77,3 +77,42 @@ For the above input provided, the following output(with the list of mutual frien
 ## Conclusion :
 
 Scala needs less lines of code compared to map reduce and its execution is also fast.
+
+## Task-2: To create a spark DataFrame using one of the given datasets, then to perform 10 intuitive questions,5 in RDD's.
+       
+### Approach Followed:
+
+
+### Configurations:
+
+
+### Input
+
+
+
+
+## Task-3: To perform Word-Count on Twitter Streaming Data using Spark.
+
+### Approach Followed:
+
+
+### Configurations:
+
+I have modified the build.sbt by adding the required dependencies as follows :
+
+3-sbtfile
+
+
+### Input :
+
+This program will directly gets the streaming twitter live data as input. This can be done by providing all the consumer keys and tokens in the run command as shown below :
+
+3-run
+
+
+### Output :
+
+
+
+
+### Conclusion :
