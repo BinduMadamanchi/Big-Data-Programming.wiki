@@ -95,6 +95,8 @@ Scala needs less lines of code compared to map reduce and its execution is also 
 
 ### Approach Followed:
 
+In order to collect the twitter streaming data or twitter data, we need to have twitter developer account. It is the place from where we will be getting all the keys and tokens from the Apps -> Keys and tokens section.
+
 
 ### Configurations:
 
@@ -105,14 +107,16 @@ I have modified the build.sbt by adding the required dependencies as follows :
 
 ### Input :
 
-This program will directly gets the streaming twitter live data as input. This can be done by providing all the consumer keys and tokens in the run command as shown below :
+This program will directly gets the twitter live streaming  data as input. This can be done by providing all the consumer keys and tokens in the run command as shown below :
 
 3-run
 
 
 ### Output :
 
+The sbt shell shell is used to run this program. And i have passed all the consumer keys and access tokens in run command from sbt shell and then executed the program.
+It generates the following output:
 
 
 
-### Conclusion :
+### Conclusion:
