@@ -68,7 +68,7 @@ The following input have been provided:
 
 ### Output:
 
-For the above input provided, the following output have been generated.
+For the above input provided, the following output(with the list of mutual friends) have been generated:
 
 ![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/Lab2/Documentation/Question-1%20Output/1-2.JPG?raw=true)
 
