@@ -108,6 +108,88 @@ The above query displays the following output:
 
 1-1
 
+### Query-2:
+This query displays all the music projects which are successful
+
+2-0
+
+The above query displays the following output:
+
+2-1
+
+### Query-3:
+This query displays all the successful current projects in US
+
+3-0
+
+The above query displays the following output:
+
+3-1
+
+
+### Query-4:
+This query displays all the projects that reached their goal
+
+4-0
+
+The above query displays the following output:
+
+4-1
+
+### Query-5:
+This query displays all the projected that are cancelled.
+
+5-0
+
+The above query displays the following output:
+
+5-1
+
+### Query-6:
+This query displays all the categories that the projects fall into.
+
+6-0
+
+The above query displays the following output:
+
+6-1
+
+### Query-7:
+This query displays different types of currency being used in the projects and their count
+
+7-0
+
+The above query displays the following output:
+
+7-1
+
+### Query-8:
+This query displays all the current projects under music category and which are failed
+
+1-0
+
+The above query displays the following output:
+
+1-1
+
+### Query-9:
+This query displays all the current projects that comes under food category.
+
+1-0
+
+The above query displays all the project Id and names of the support projects
+
+1-1
+
+### Query-10:
+Join operation performed on two tables:
+
+1-0
+
+The above query displays the following output:
+
+1-1
+
 ### Configurations:
 
 I have modified the build.sbt by modifying the required dependencies as follows:
@@ -190,7 +272,7 @@ And now, using the built in function, we can find out the page rank as follows:
 
 ![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/Lab2/Documentation/Question-4%20Output/4-5.JPG?raw=true)
 
-PageRank is an algorithm used by Google Search to rank websites in their search engine results. PageRank is a way of measuring the importance of website pages.
+PageRank is an algorithm used by Google Search to rank websites in their search engine results. PageRank is a way of measuring the importance of website pages. Based on the weights of the page rank algorithms, search engine will be displaying the pages.
 
 
 ### Configurations:
