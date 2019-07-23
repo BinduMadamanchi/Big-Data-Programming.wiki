@@ -79,15 +79,42 @@ For the above input provided, the following output(with the list of mutual frien
 Scala needs less lines of code compared to map reduce and its execution is also fast.
 
 ## Task-2: To create a spark DataFrame using one of the given datasets, then to perform 10 intuitive questions,5 in RDD's.
-       
+
+### Dataset Used:
+
+I have used the Kickstarter Projects dataset from the following link: 
+https://www.kaggle.com/kemical/kickstarter-projects
+ 
 ### Approach Followed:
 
+A) For first bit in task-2, Firstly i have downloaded the given dataset into the local and then loaded them and created a dataframe as shown in the code below.As mentioned, i have also used the different struct types for the kickstarter projects dataset.Also defined several struct types as shown below:
+
+code1
+
+code2
+
+code3
+
+I have also created the views as shown above and then performed some SQL queries on that.
+
+B) To perform 10 SQL queries on the used dataset:
+
+### Query-1:
+This query displays all the current projects that comes under food category.
+
+1-0
+
+The above query displays the following output:
+
+1-1
 
 ### Configurations:
 
+I have modified the build.sbt by modifying the required dependencies as follows:
 
-### Input
+2-sbt
 
+### Conclusion :
 
 
 
