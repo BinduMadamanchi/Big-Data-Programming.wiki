@@ -95,7 +95,15 @@ Scala needs less lines of code compared to map reduce and its execution is also 
 
 ### Approach Followed:
 
-In order to collect the twitter streaming data or twitter data, we need to have twitter developer account. It is the place from where we will be getting all the keys and tokens from the Apps -> Keys and tokens section.
+In order to collect the twitter streaming data or twitter data, we need to have twitter developer account which need to be verified and approved by the twitter once created by the user. It is the place from where we will be getting all the keys and tokens from the Apps -> Keys and tokens section as shown below through which we can collect the twitter data.
+
+twitter
+
+So, after getting to this, with the help of the spark streaming API the twitter data can be streamed. Now this streaming data is passed on to the map and reduce functions, which will fing out the word count and will output the aggregated output.
+
+3-0
+
+In the above code, we collected the data with the help of the hashtags and with a filter  " ", which is a default for the word count.Now word count is performed on this filtered data. And here Twitter4j is used for integration.TwitterUtils helps in streaming of the data.
 
 
 ### Configurations:
@@ -117,6 +125,77 @@ This program will directly gets the twitter live streaming  data as input. This 
 The sbt shell shell is used to run this program. And i have passed all the consumer keys and access tokens in run command from sbt shell and then executed the program.
 It generates the following output:
 
+3-1
+
+3-2
 
 
 ### Conclusion:
+
+In output screenshots, we can see the time frame for this program. Its running smoothly from which we can tell the code for wordcount using map reduce is efficient. And wordcount for streaming data is successfully acheived.
+
+
+## Task-4: To perform page rank algorithm by considering one of the given datasets.
+
+### Approach Followed:
+
+In this, i used the graphframes for creating the graph. In order to construct a graph,one requires edges and the vertices which can be finded out from given datasets with data frames.
+Here are some of the code snippets:
+
+4-1
+
+Firstly i has set the initial spark configurations and spark contextas shown above.
+And then i have loaded the datasets and then created the dataframes from the given datasets as shown below.
+
+4-2
+
+As mentioned, one needs vertices and the edges to construct a graph.The code for determining the vertices and edges is shown below.For this, we need id, src and dst fields.They are specified as shown below :
+
+4-3
+
+In above code, the groupid is named to id and the edges of group1 and group2 is named as the source and destination.
+
+And now as we got both the vertices and edges, graph can be constructed from graphframe as below:
+
+4-4
+
+And now, using the built in function, we can find out the page rank as follows:
+
+4-5
+
+PageRank is an algorithm used by Google Search to rank websites in their search engine results. PageRank is a way of measuring the importance of website pages.
+
+
+### Configurations:
+
+I have modified the build.sbt by adding the required dependencies as follows :
+
+4-0
+
+
+### Input :
+
+The csv files from the nashville-meet-up dataset are given as the input for constructing the dataframes and then the vertices and edges.
+
+### Output :
+
+The following output is generated when the above input is provided to the page rank algorithm.
+
+4-6
+
+4-7
+
+### Conclusion:
+
+The graph has been successfully created with the help of the graphframes and calculated the page rank for both the vertices and the edges as shown above.The following is the root structure for the page rank algorithm.
+
+4-structure
+
+## References:
+
+
+
+## Video Link:
+
+[https://drive.google.com/open?id=1DvMODVXyKl8ruIWETZVbqFZ_gmmf_rlT](https://drive.google.com/open?id=1DvMODVXyKl8ruIWETZVbqFZ_gmmf_rlT)
+
