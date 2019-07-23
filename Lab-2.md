@@ -89,11 +89,11 @@ https://www.kaggle.com/kemical/kickstarter-projects
 
 A) For first bit in task-2, Firstly i have downloaded the given dataset into the local and then loaded them and created a dataframe as shown in the code below.As mentioned, i have also used the different struct types for the kickstarter projects dataset.Also defined several struct types as shown below:
 
-code1
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/Lab2/Documentation/Question-2%20Output/code1.JPG?raw=true)
 
-code2
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/Lab2/Documentation/Question-2%20Output/code2.JPG?raw=true)
 
-code3
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/Lab2/Documentation/Question-2%20Output/code3.JPG?raw=true)
 
 I have also created the views as shown above and then performed some SQL queries on that.
 
@@ -102,99 +102,99 @@ B) To perform 10 SQL queries on the used dataset:
 ### Query-1:
 This query displays all the current projects that comes under food category.
 
-1-0
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/Lab2/Documentation/Question-2%20Output/1-0.JPG?raw=true)
 
 The above query displays the following output:
 
-1-1
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/Lab2/Documentation/Question-2%20Output/1-1.JPG?raw=true)
 
 ### Query-2:
 This query displays all the music projects which are successful
 
-2-0
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/Lab2/Documentation/Question-2%20Output/2-0.JPG?raw=true)
 
 The above query displays the following output:
 
-2-1
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/Lab2/Documentation/Question-2%20Output/2-1.JPG?raw=true)
 
 ### Query-3:
 This query displays all the successful current projects in US
 
-3-0
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/Lab2/Documentation/Question-2%20Output/3-0.JPG?raw=true)
 
 The above query displays the following output:
 
-3-1
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/Lab2/Documentation/Question-2%20Output/3-1.JPG?raw=true)
 
 
 ### Query-4:
 This query displays all the projects that reached their goal
 
-4-0
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/Lab2/Documentation/Question-2%20Output/4-0.JPG?raw=true)
 
 The above query displays the following output:
 
-4-1
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/Lab2/Documentation/Question-2%20Output/4-1.JPG?raw=true)
 
 ### Query-5:
 This query displays all the projected that are cancelled.
 
-5-0
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/Lab2/Documentation/Question-2%20Output/5-0.JPG?raw=true)
 
 The above query displays the following output:
 
-5-1
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/Lab2/Documentation/Question-2%20Output/5-1.JPG?raw=true)
 
 ### Query-6:
 This query displays all the categories that the projects fall into.
 
-6-0
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/Lab2/Documentation/Question-2%20Output/6-0.JPG?raw=true)
 
 The above query displays the following output:
 
-6-1
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/Lab2/Documentation/Question-2%20Output/6-1.JPG?raw=true)
 
 ### Query-7:
 This query displays different types of currency being used in the projects and their count
 
-7-0
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/Lab2/Documentation/Question-2%20Output/7-0.JPG?raw=true)
 
 The above query displays the following output:
 
-7-1
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/Lab2/Documentation/Question-2%20Output/7-1.JPG?raw=true)
 
 ### Query-8:
 This query displays all the current projects under music category and which are failed
 
-1-0
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/Lab2/Documentation/Question-2%20Output/8-0.JPG?raw=true)
 
 The above query displays the following output:
 
-1-1
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/Lab2/Documentation/Question-2%20Output/8-1.JPG?raw=true)
 
 ### Query-9:
 This query displays all the current projects that comes under food category.
 
-1-0
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/Lab2/Documentation/Question-2%20Output/9-0.JPG?raw=true)
 
 The above query displays all the project Id and names of the support projects
 
-1-1
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/Lab2/Documentation/Question-2%20Output/9-1.JPG?raw=true)
 
 ### Query-10:
 Join operation performed on two tables:
 
-1-0
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/Lab2/Documentation/Question-2%20Output/10-0.JPG?raw=true)
 
 The above query displays the following output:
 
-1-1
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/Lab2/Documentation/Question-2%20Output/10-1.JPG?raw=true)
 
 ### Configurations:
 
 I have modified the build.sbt by modifying the required dependencies as follows:
 
-2-sbt
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/Lab2/Documentation/Question-2%20Output/2-sbt.JPG?raw=true)
 
 ### Conclusion :
 
