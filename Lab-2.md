@@ -5,10 +5,16 @@
 ## Lab Assignment 2
 
 ## Aim: 
-       1) To implement MapReduce algorithm for finding Facebook common friends problem.
-       2) To create a spark DataFrame using one of the given datasets, then to perform 10 intuitive questions,5 in RDD's.
-       3) To perform Word-Count on Twitter Streaming Data using Spark. 
-       4) To perform page rank algorithm by considering one of the given datasets.
+       Question 1:
+       To implement MapReduce algorithm for finding Facebook common friends problem.
+       Question 2:
+       a)To Create  a  Spark  DataFrame  using  one  of  datasets and try  to  use  all  different StructType.
+       b)Perform   10   intuitive   questions   in   Dataset   
+       c)Perform any 5 queries in Spark RDD’s and Spark Data Frames. 
+       Question 3:
+       To perform Word-Count on Twitter Streaming Data using Spark. 
+       Question 4:
+       To perform page rank algorithm by considering one of the given datasets.
 
 ## Tools & Technologies used:
 
