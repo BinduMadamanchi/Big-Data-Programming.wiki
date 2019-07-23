@@ -307,11 +307,6 @@ And now, using the built in function, we can find out the page rank as follows:
 
 PageRank is an algorithm used by Google Search to rank websites in their search engine results. PageRank is a way of measuring the importance of website pages. Based on the weights of the page rank algorithms, search engine will be displaying the pages.
 
-### B) 
-GraphX is the Spark API for the creation of the graphs.
-The GraphX API enables users to view data both as graphs and as collections (i.e., RDDs) without data movement or duplication.It can also be used for data-parallel computation in one system with a single composable API.But inorder to draw a graph, we require both the vertices and edges and where we will have 3 main fields that are id, src, dst. Using this GraphX API, we can develop efficient programs with high speed.
- 
-
 ### Configurations:
 
 I have modified the build.sbt by adding the required dependencies as follows :
@@ -336,6 +331,10 @@ The following output is generated when the above input is provided to the page r
 The graph has been successfully created with the help of the graphframes and calculated the page rank for both the vertices and the edges as shown above.The following is the root structure for the page rank algorithm.
 
 ![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/Lab2/Documentation/Question-4%20Output/4-structure.JPG?raw=true)
+
+### B) 
+GraphX is the Spark API for the creation of the graphs.
+The GraphX API enables users to view data both as graphs and as collections (i.e., RDDs) without data movement or duplication.It can also be used for data-parallel computation in one system with a single composable API.But inorder to draw a graph, we require both the vertices and edges and where we will have 3 main fields that are id, src, dst. Using this GraphX API, we can develop efficient programs with high speed.
 
 ## Video Link:
 
