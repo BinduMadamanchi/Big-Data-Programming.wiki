@@ -190,6 +190,39 @@ The above query displays the following output:
 
 ![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/Lab2/Documentation/Question-2%20Output/10-1.JPG?raw=true)
 
+C)  RDD queries
+
+### Query-1 :
+To display all the rows that come under music category
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/Lab2/Documentation/Question-2%20Output/11-0.JPG?raw=true)
+The following output have been displayed:
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/Lab2/Documentation/Question-2%20Output/11-1.JPG?raw=true)
+
+### Query-2:
+To display the records which have reached the project goal
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/Lab2/Documentation/Question-2%20Output/12-0.JPG?raw=true)
+The following output have been displayed:
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/Lab2/Documentation/Question-2%20Output/12-1.JPG?raw=true)
+
+### Query-3:
+To display the records of the projects which are successful
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/Lab2/Documentation/Question-2%20Output/13-0.JPG?raw=true)
+The following output have been displayed:
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/Lab2/Documentation/Question-2%20Output/13-1.JPG?raw=true)
+
+### Query-4:
+To display the records which have collected funds greater than 5000
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/Lab2/Documentation/Question-2%20Output/14-0.JPG?raw=true)
+The following output have been displayed:
+I did not get any data as there is no output matched.
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/Lab2/Documentation/Question-2%20Output/14-1.JPG?raw=true)
+
+### Query-5:
+To display the records which will list all the projects from US
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/Lab2/Documentation/Question-2%20Output/15-0.JPG?raw=true)
+The following output have been displayed:
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/Lab2/Documentation/Question-2%20Output/15-1.JPG?raw=true)
+
 ### Configurations:
 
 I have modified the build.sbt by modifying the required dependencies as follows:
@@ -197,7 +230,7 @@ I have modified the build.sbt by modifying the required dependencies as follows:
 ![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/Lab2/Documentation/Question-2%20Output/2-sbt.JPG?raw=true)
 
 ### Conclusion :
-
+I have executed successfully the 10 sql queries along with 5 RDD queries which are successful but have taken a little more time as data is very large.
 
 
 ## Task-3: To perform Word-Count on Twitter Streaming Data using Spark.
@@ -206,7 +239,7 @@ I have modified the build.sbt by modifying the required dependencies as follows:
 
 In order to collect the twitter streaming data or twitter data, we need to have twitter developer account which need to be verified and approved by the twitter once created by the user. It is the place from where we will be getting all the keys and tokens from the Apps -> Keys and tokens section as shown below through which we can collect the twitter data.
 
-twitter
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/Lab2/Documentation/Question-3%20Output/twitter.JPG?raw=true)
 
 So, after getting to this, with the help of the spark streaming API the twitter data can be streamed. Now this streaming data is passed on to the map and reduce functions, which will fing out the word count and will output the aggregated output.
 
@@ -274,6 +307,10 @@ And now, using the built in function, we can find out the page rank as follows:
 
 PageRank is an algorithm used by Google Search to rank websites in their search engine results. PageRank is a way of measuring the importance of website pages. Based on the weights of the page rank algorithms, search engine will be displaying the pages.
 
+### B) 
+GraphX is the Spark API for the creation of the graphs.
+The GraphX API enables users to view data both as graphs and as collections (i.e., RDDs) without data movement or duplication.It can also be used for data-parallel computation in one system with a single composable API.But inorder to draw a graph, we require both the vertices and edges and where we will have 3 main fields that are id, src, dst. Using this GraphX API, we can develop efficient programs with high speed.
+ 
 
 ### Configurations:
 
@@ -299,10 +336,6 @@ The following output is generated when the above input is provided to the page r
 The graph has been successfully created with the help of the graphframes and calculated the page rank for both the vertices and the edges as shown above.The following is the root structure for the page rank algorithm.
 
 ![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/Lab2/Documentation/Question-4%20Output/4-structure.JPG?raw=true)
-
-## References:
-
-
 
 ## Video Link:
 
