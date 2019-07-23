@@ -221,6 +221,7 @@ I did not get any data as there is no output matched.
 To display the records which will list all the projects from US
 ![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/Lab2/Documentation/Question-2%20Output/15-0.JPG?raw=true)
 The following output have been displayed:
+
 ![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/Lab2/Documentation/Question-2%20Output/15-1.JPG?raw=true)
 
 ### Configurations:
