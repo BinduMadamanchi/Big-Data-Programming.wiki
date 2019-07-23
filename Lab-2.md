@@ -337,6 +337,14 @@ The graph has been successfully created with the help of the graphframes and cal
 GraphX is the Spark API for the creation of the graphs.
 The GraphX API enables users to view data both as graphs and as collections (i.e., RDDs) without data movement or duplication.It can also be used for data-parallel computation in one system with a single composable API.But inorder to draw a graph, we require both the vertices and edges and where we will have 3 main fields that are id, src, dst. Using this GraphX API, we can develop efficient programs with high speed.
 
+## References:
+
+http://ampcamp.berkeley.edu/6/exercises/graph-analytics-with-graphx.html
+https://medium.com/@harinilabs/day-6-realtime-tweets-analysis-using-spark-streaming-with-scala-10a9937aae57
+https://medium.com/@mrpowers/adding-structtype-columns-to-spark-dataframes-b44125409803
+Previous Icps from class
+Lecture slides
+
 ## Video Link:
 
 [https://drive.google.com/open?id=1DvMODVXyKl8ruIWETZVbqFZ_gmmf_rlT](https://drive.google.com/open?id=1DvMODVXyKl8ruIWETZVbqFZ_gmmf_rlT)
