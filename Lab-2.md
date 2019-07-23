@@ -101,7 +101,7 @@ twitter
 
 So, after getting to this, with the help of the spark streaming API the twitter data can be streamed. Now this streaming data is passed on to the map and reduce functions, which will fing out the word count and will output the aggregated output.
 
-3-0
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/Lab2/Documentation/Question-3%20Output/3-0.JPG?raw=true)
 
 In the above code, we collected the data with the help of the hashtags and with a filter  " ", which is a default for the word count.Now word count is performed on this filtered data. And here Twitter4j is used for integration.TwitterUtils helps in streaming of the data.
 
@@ -110,14 +110,14 @@ In the above code, we collected the data with the help of the hashtags and with 
 
 I have modified the build.sbt by adding the required dependencies as follows :
 
-3-sbtfile
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/Lab2/Documentation/Question-3%20Output/3-sbtfile.JPG?raw=true)
 
 
 ### Input :
 
 This program will directly gets the twitter live streaming  data as input. This can be done by providing all the consumer keys and tokens in the run command as shown below :
 
-3-run
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/Lab2/Documentation/Question-3%20Output/3-run.JPG?raw=true)
 
 
 ### Output :
@@ -125,9 +125,9 @@ This program will directly gets the twitter live streaming  data as input. This 
 The sbt shell shell is used to run this program. And i have passed all the consumer keys and access tokens in run command from sbt shell and then executed the program.
 It generates the following output:
 
-3-1
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/Lab2/Documentation/Question-3%20Output/3-1.JPG?raw=true)
 
-3-2
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/Lab2/Documentation/Question-3%20Output/3-2.JPG?raw=true)
 
 
 ### Conclusion:
@@ -142,26 +142,26 @@ In output screenshots, we can see the time frame for this program. Its running s
 In this, i used the graphframes for creating the graph. In order to construct a graph,one requires edges and the vertices which can be finded out from given datasets with data frames.
 Here are some of the code snippets:
 
-4-1
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/Lab2/Documentation/Question-4%20Output/4-1.JPG?raw=true)
 
 Firstly i has set the initial spark configurations and spark contextas shown above.
 And then i have loaded the datasets and then created the dataframes from the given datasets as shown below.
 
-4-2
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/Lab2/Documentation/Question-4%20Output/4-2.JPG?raw=true)
 
 As mentioned, one needs vertices and the edges to construct a graph.The code for determining the vertices and edges is shown below.For this, we need id, src and dst fields.They are specified as shown below :
 
-4-3
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/Lab2/Documentation/Question-4%20Output/4-3.JPG?raw=true)
 
 In above code, the groupid is named to id and the edges of group1 and group2 is named as the source and destination.
 
 And now as we got both the vertices and edges, graph can be constructed from graphframe as below:
 
-4-4
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/Lab2/Documentation/Question-4%20Output/4-4.JPG?raw=true)
 
 And now, using the built in function, we can find out the page rank as follows:
 
-4-5
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/Lab2/Documentation/Question-4%20Output/4-5.JPG?raw=true)
 
 PageRank is an algorithm used by Google Search to rank websites in their search engine results. PageRank is a way of measuring the importance of website pages.
 
@@ -170,7 +170,7 @@ PageRank is an algorithm used by Google Search to rank websites in their search 
 
 I have modified the build.sbt by adding the required dependencies as follows :
 
-4-0
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/Lab2/Documentation/Question-4%20Output/4-0.JPG?raw=true)
 
 
 ### Input :
@@ -181,15 +181,15 @@ The csv files from the nashville-meet-up dataset are given as the input for cons
 
 The following output is generated when the above input is provided to the page rank algorithm.
 
-4-6
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/Lab2/Documentation/Question-4%20Output/4-6.JPG?raw=true)
 
-4-7
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/Lab2/Documentation/Question-4%20Output/4-7.JPG?raw=true)
 
 ### Conclusion:
 
 The graph has been successfully created with the help of the graphframes and calculated the page rank for both the vertices and the edges as shown above.The following is the root structure for the page rank algorithm.
 
-4-structure
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/Lab2/Documentation/Question-4%20Output/4-structure.JPG?raw=true)
 
 ## References:
 
