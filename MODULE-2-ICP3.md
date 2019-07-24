@@ -32,7 +32,7 @@
   I have considered the given dataset named "survey.csv" for this ICP and then created the data frame. 
 The code for creating and loading the dataframe is as shown below :
 
-![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/Spark/ICP3/Documentation/1.JPG?raw=true)
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/SPARK%20MODULE-2/ICP3/Documentation/1.JPG?raw=true)
 
 ### Task-2: Saving the data to the file.
 
