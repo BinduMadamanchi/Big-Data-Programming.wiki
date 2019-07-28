@@ -104,11 +104,49 @@ Finally the Cluster centers are made and shown as below:
 
 ### Question-1: Linear Regression
 
-
+Here in the Linear regression based on the information provided, the goal is to come up with a model to predict median value of a given data in the area.
+Scatter matrix is a great way to roughly determine if we have a linear correlation between multiple independent variables.
 
 ### Dataset Used:
 
 [https://archive.ics.uci.edu/ml/datasets/Automobile](https://archive.ics.uci.edu/ml/datasets/Automobile)
+
+### Approach Followed:
+
+Here the regression will be performed on the given data automobile.csv. The maximum number of iterations given here are 10 and now transformation is performed on this data.Now this model is fitted on the test data.
+The generated output have the number of iterations ran, residuals and RMSE.
+The code for linear regression is as follows:
+
+
+
+
+
+### Output:
+
+
+
+
+
+
+### Question-2: Logistic Regression 
+
+### Dataset Used:
+
+[https://archive.ics.uci.edu/ml/datasets/Automobile](https://archive.ics.uci.edu/ml/datasets/Automobile)
+
+### Approach Followed:
+
+It uses the logistic function to model a binary dependent variable, altough many more complex extensions exist.
+Now the logistic regression is run on fitted data first and then the test data. The data that is used here from the above csv file.
+The code for logistic regression is as follows:
+
+
+
+
+### Output:
+
+The output of this code generates the coefficients,multinomial coefficients and multinomial intercepts.
+
 
 
 
