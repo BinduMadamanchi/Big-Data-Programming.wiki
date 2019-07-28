@@ -86,7 +86,29 @@ Random forests are an ensemble learningmethod forclassification,regression and o
 
 ### Question-4: K-Means
 
+K-means clustering aims to partition n observations  into k clusters in which each observation belongs to  the cluster with the nearest mean, serving as a  prototype of the cluster.
+Here firstly the diabetics csv file is loaded and then RDD is created on it.Also a vector is created based on the feature columns.Now a model is tranined by using the training data.
+And now this is tested on the testing data as shown below.
 
+
+
+### Output:
+
+Finally the Cluster centers are made and shown as below:
+
+
+
+
+
+## Task-3: Regression
+
+### Question-1: Linear Regression
+
+
+
+### Dataset Used:
+
+[https://archive.ics.uci.edu/ml/datasets/Automobile](https://archive.ics.uci.edu/ml/datasets/Automobile)
 
 
 
