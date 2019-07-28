@@ -29,8 +29,6 @@ Pyspark has the Machine Learning API in Python and Apache Spark has the Machine 
 * I have also setup the winutils in C folder by copy pasting the winutils.exe file into the bin folder.
 * Then installed the pip and all the required configurations in Pycharm.
 
-## Approach Followed:
-
 ### Task-1:
 
 ### Question 1: Naive Bayes
@@ -45,6 +43,51 @@ For this i have used the adult dataset from the below link:
 [https://archive.ics.uci.edu/ml/datasets/Adult](https://archive.ics.uci.edu/ml/datasets/Adult)
 
 The code that i have used on the above dataset is as follows:
+
+
+
+## Approach Followed:
+
+Firstly i have created the RDD on the given dataset that is the Adult.csv. And the RDD with a labeled point is given as input to the above code.I have renamed the age field as the label.
+secondly i had splitted the data into training data and the testing data. And then i have fitted the model to the test data at last, which will gives us the accuracy of the classifier model.
+
+### Output:
+
+The accuracy of the model will be given as the output as follows:
+
+
+
+
+## Question 2: Decision Trees
+
+Decision Tree algorithm belongs to the family of supervised learning algorithms. Unlike other supervised learning algorithms, decision tree algorithm can be used for solving regression and classification problems too.
+
+The code for the decison trees is as follows:
+
+
+
+### Approach Followed:
+
+Firstly we will be settig the best attribute of the dataset as the root of the tree.Secondly we split the training data into the subsets such that each subset contains data with the same value for an attribute.
+Then we will be repeating these 2 steps(recursive) until we find out the root node in all branches of the data in order to maximize the information gain at a tree node.
+After running the above decision tree code on the testing data(that is fitting the model), the accuracy of the classifier is generated as the output.
+
+### Output:
+
+
+
+
+
+### Random Forest:
+Random forests are an ensemble learningmethod forclassification,regression and other tasks, that operate by constructing a multitude of decision trees at training time and outputting the class that is the mode of the classes (classification) or mean prediction (regression) of the individual trees.
+
+
+## Task-2 :CLUSTERING
+
+### Question-4: K-Means
+
+
+
 
 
 
