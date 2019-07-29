@@ -44,7 +44,9 @@ For this i have used the adult dataset from the below link:
 
 The code that i have used on the above dataset is as follows:
 
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/SPARK%20MODULE-2/ICP7/Documentation/1.JPG?raw=true)
 
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/SPARK%20MODULE-2/ICP7/Documentation/2.JPG?raw=true)
 
 ## Approach Followed:
 
@@ -55,8 +57,7 @@ secondly i had splitted the data into training data and the testing data. And th
 
 The accuracy of the model will be given as the output as follows:
 
-
-
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/SPARK%20MODULE-2/ICP7/Documentation/3.JPG?raw=true)
 
 ## Question 2: Decision Trees
 
@@ -64,7 +65,9 @@ Decision Tree algorithm belongs to the family of supervised learning algorithms.
 
 The code for the decison trees is as follows:
 
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/SPARK%20MODULE-2/ICP7/Documentation/4.JPG?raw=true)
 
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/SPARK%20MODULE-2/ICP7/Documentation/5.JPG?raw=true)
 
 ### Approach Followed:
 
@@ -74,9 +77,7 @@ After running the above decision tree code on the testing data(that is fitting t
 
 ### Output:
 
-
-
-
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/SPARK%20MODULE-2/ICP7/Documentation/6.JPG?raw=true)
 
 ### Random Forest:
 Random forests are an ensemble learningmethod forclassification,regression and other tasks, that operate by constructing a multitude of decision trees at training time and outputting the class that is the mode of the classes (classification) or mean prediction (regression) of the individual trees.
@@ -90,15 +91,15 @@ K-means clustering aims to partition n observations  into k clusters in which ea
 Here firstly the diabetics csv file is loaded and then RDD is created on it.Also a vector is created based on the feature columns.Now a model is tranined by using the training data.
 And now this is tested on the testing data as shown below.
 
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/SPARK%20MODULE-2/ICP7/Documentation/7.JPG?raw=true)
 
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/SPARK%20MODULE-2/ICP7/Documentation/8.JPG?raw=true)
 
 ### Output:
 
 Finally the Cluster centers are made and shown as below:
 
-
-
-
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/SPARK%20MODULE-2/ICP7/Documentation/9.JPG?raw=true)
 
 ## Task-3: Regression
 
@@ -117,16 +118,17 @@ Here the regression will be performed on the given data automobile.csv. The maxi
 The generated output have the number of iterations ran, residuals and RMSE.
 The code for linear regression is as follows:
 
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/SPARK%20MODULE-2/ICP7/Documentation/10.JPG?raw=true)
 
-
-
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/SPARK%20MODULE-2/ICP7/Documentation/11.JPG?raw=true)
 
 ### Output:
 
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/SPARK%20MODULE-2/ICP7/Documentation/12.JPG?raw=true)
 
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/SPARK%20MODULE-2/ICP7/Documentation/13.JPG?raw=true)
 
-
-
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/SPARK%20MODULE-2/ICP7/Documentation/14.JPG?raw=true)
 
 ### Question-2: Logistic Regression 
 
@@ -140,14 +142,15 @@ It uses the logistic function to model a binary dependent variable, altough many
 Now the logistic regression is run on fitted data first and then the test data. The data that is used here from the above csv file.
 The code for logistic regression is as follows:
 
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/SPARK%20MODULE-2/ICP7/Documentation/15.JPG?raw=true)
 
-
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/SPARK%20MODULE-2/ICP7/Documentation/16.JPG?raw=true)
 
 ### Output:
 
 The output of this code generates the coefficients,multinomial coefficients and multinomial intercepts.
 
-
+![](https://github.com/BinduMadamanchi/Big-Data-Programming/blob/master/SPARK%20MODULE-2/ICP7/Documentation/17.JPG?raw=true)
 
 
 
